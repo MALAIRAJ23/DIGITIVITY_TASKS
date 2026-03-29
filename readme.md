@@ -126,3 +126,4 @@ The model can predict Airbnb prices in real time based on user inputs.
 
 **MALAI RAJ R**
 "# DIGITIVITY_TASKS" 
+"# DIGITIVITY_TASKS" 
