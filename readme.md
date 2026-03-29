@@ -1,13 +1,13 @@
-# 🏠 Airbnb Price Prediction (ML + Flask)
+#  Airbnb Price Prediction (ML + Flask)
 
-## 📌 Project Overview
+##  Project Overview
 
 This project predicts Airbnb listing prices using Machine Learning.
 It includes data preprocessing, model training, evaluation, and a Flask web app for real-time predictions.
 
 ---
 
-## 📂 Project Structure
+##  Project Structure
 
 ```
 DIGITIVITY/
@@ -26,7 +26,7 @@ DIGITIVITY/
 
 ---
 
-## ⚙️ Technologies Used
+##  Technologies Used
 
 * Python
 * Pandas, NumPy
@@ -36,7 +36,7 @@ DIGITIVITY/
 
 ---
 
-## 🔄 Workflow
+##  Workflow
 
 ### 1. Data Preprocessing
 
@@ -76,9 +76,9 @@ DIGITIVITY/
 
 ---
 
-## 🚀 How to Run
+##  How to Run
 
-### ▶️ Run Notebook
+###  Run Notebook
 
 Open:
 
@@ -86,7 +86,7 @@ Open:
 air_bnb.ipynb
 ```
 
-### ▶️ Run Flask App
+###  Run Flask App
 
 ```bash
 python app.py
@@ -100,14 +100,14 @@ http://127.0.0.1:5000/
 
 ---
 
-## 📊 Output
+##  Output
 
 * Predicts Airbnb price based on user inputs
 * Displays result in web interface
 
 ---
 
-## 💡 Key Insights
+##  Key Insights
 
 * Location and room type strongly influence price
 * Outlier removal improved accuracy
@@ -115,7 +115,7 @@ http://127.0.0.1:5000/
 
 ---
 
-## 🏁 Conclusion
+##  Conclusion
 
 This project demonstrates a complete end-to-end machine learning pipeline, including deployment using Flask.
 The model can predict Airbnb prices in real time based on user inputs.
